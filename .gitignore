@@ -1,0 +1,21 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+# Visual Studio user settings
+*.user
+
+# Development settings (local)
+appsettings.Development.json
+*.user
+appsettings.Development.json
+appsettings.Development.json
+# Visual Studio user settings
+*.user
+
+# Local dev settings
+appsettings.Development.json
